@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7b8d2"/><stop offset=".52" stop-color="#e98bb8"/><stop offset="1" stop-color="#c978a8"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#pink)"/>
+<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<g fill="#fff2f8" opacity=".9">
+ <path d="M112 64h12v12h-12zM100 76h36v12h-36zM112 88h12v12h-12z"/>
+ <path d="M1010 48h12v12h-12zM998 60h36v12h-36zM1010 72h12v12h-12z"/>
+ <path d="M850 210h10v10h-10zM840 220h30v10h-30zM850 230h10v10h-10z"/>
+ <circle cx="265" cy="52" r="4"/><circle cx="730" cy="78" r="5"/><circle cx="1100" cy="170" r="4"/><circle cx="540" cy="235" r="4"/>
+</g>
+<g fill="#a94f82" opacity=".8">
+ <path d="M80 205h16v16H80zM96 189h16v16H96zM112 205h16v16h-16zM96 221h16v16H96z"/>
+ <path d="M1070 110h16v16h-16zM1086 94h16v16h-16zM1102 110h16v16h-16zM1086 126h16v16h-16z"/>
+</g>
+<path d="M0 270 Q190 225 360 265 T720 258 T1200 250 V300 H0Z" fill="#fff1f7" opacity=".28"/>
+<g fill="#fff7fb" opacity=".85">
+ <path d="M580 80h8v24h-8zM572 88h24v8h-24z"/>
+ <path d="M920 205h8v24h-8zM912 213h24v8h-24z"/>
+</g>
+<text x="600" y="145" text-anchor="middle" fill="#743653" font-family="monospace" font-size="25" letter-spacing="7" opacity=".9">MARIAM'S CORNER OF THE INTERNET</text>
+<text x="600" y="188" text-anchor="middle" fill="#fff7fb" font-family="monospace" font-size="15" letter-spacing="3">MACHINE LEARNING  ·  DEEP LEARNING  ·  CREATIVE AI</text>
+</svg>
