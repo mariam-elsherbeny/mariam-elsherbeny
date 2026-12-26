@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cozy-pixel-banner.svg" width="100%" alt="Cozy pink pixel-art desk scene with Mariam's mascot and a sleeping cat" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/e3ffe396-b9ea-41c0-9838-e3eea87039c4" />
 
 # Mariam Elsherbeny
 
