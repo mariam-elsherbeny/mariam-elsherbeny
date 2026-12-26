@@ -2,7 +2,7 @@
 
 <img src="assets/pink-banner.svg" width="100%" alt="Soft pink pixel-inspired profile banner" />
 
-<img src="assets/mascot.png" width="120" alt="Mariam's pixel-art mascot" />
+<img src="assets/mascot-transparent.svg" width="120" alt="Mariam's pixel-art mascot" />
 
 # Mariam Elsherbeny
 
