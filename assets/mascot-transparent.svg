@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" shape-rendering="crispEdges">
+<g stroke="#24152f" stroke-width="5" stroke-linejoin="round">
+<!-- hair silhouette -->
+<path fill="#382044" d="M48 111V75h12V51h24V39h72v12h24v24h12v72h-12v36h-12v24h-24v-12H72v12H48v-24H36v-48h12z"/>
+<path fill="#512b58" d="M60 76h12V64h24V52h48v12h24v12h12v60h-12v24h-12v12h-24v-12H84v12H60v-24H48v-48h12z"/>
+<!-- face -->
+<path fill="#ffd0bd" d="M78 84h84v12h12v60h-12v24H90v-12H78v-24H66v-36h12z"/>
+<!-- side locks -->
+<path fill="#382044" d="M60 84h18v72H66v24H54v-36H48v-36h12zM162 72h18v48h12v48h-12v24h-18v-36h12V96h-12z"/>
+<!-- eyes -->
+<path fill="#24152f" d="M84 120h12v24H84zM144 120h12v24h-12z"/>
+<path fill="#fff1f7" stroke="none" d="M84 120h6v6h-6zM144 120h6v6h-6z"/>
+<!-- blush + smile -->
+<path fill="#f58ba8" stroke="none" d="M72 150h18v8H72zM150 150h18v8h-18z"/>
+<path fill="#a83f70" d="M108 156h24v8h-24z"/>
+<!-- fringe -->
+<path fill="#382044" d="M72 84V72h24V60h48v12h18v24h-18V84h-24v12h-12V84H96v12H84v12H72z"/>
+<!-- star clip -->
+<path fill="#ff7da9" d="M72 72h10v-10h10v10h10v10H92v10H82V82H72z"/>
+<!-- shirt -->
+<path fill="#e98bb8" d="M72 180h24v-12h48v12h24v24h12v24H60v-24h12z"/>
+<path fill="#f7b8d2" stroke="none" d="M96 180h48v12H96zM84 204h12v12H84zM144 204h12v12h-12z"/>
+<!-- laptop -->
+<path fill="#92709d" d="M102 186h84v48h-84z"/>
+<path fill="#c9a8cf" stroke="none" d="M108 192h72v36h-72z"/>
+<path fill="#fff0f7" stroke="none" d="M138 204h8v8h8v8h-8v8h-8v-8h-8v-8h8z"/>
+<path fill="#4b315c" d="M90 234h108v6H90z"/>
+</g>
+<!-- little sparkles -->
+<g fill="#f58bb8"><path d="M28 88h8v24h-8zM20 96h24v8H20zM202 54h8v24h-8zM194 62h24v8h-24z"/></g>
+</svg>
