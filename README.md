@@ -4,9 +4,9 @@
 
 # Mariam Elsherbeny
 
-**ML & Deep Learning Engineer**
+**AI & ML Engineer**
 
-I build practical AI systems — from model experiments to working applications.
+I build AI systems — from model experiments to working applications.
 
 <a href="https://www.linkedin.com/in/mariam-el-sherbeny/"><img src="https://img.shields.io/badge/LinkedIn-c76b9c?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/mariam-elsherbeny"><img src="https://img.shields.io/badge/GitHub-4b3456?style=for-the-badge&logo=github&logoColor=white" /></a>
