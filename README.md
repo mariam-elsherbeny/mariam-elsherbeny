@@ -1,72 +1,94 @@
 <div align="center">
 
-<img src="assets/pink-banner.svg" width="100%" alt="Soft pink pixel-inspired profile banner" />
-
-<img src="assets/mascot-transparent.svg" width="120" alt="Mariam's pixel-art mascot" />
+<img src="assets/cozy-pixel-banner.svg" width="100%" alt="Cozy pink pixel-art desk scene with Mariam's mascot and a sleeping cat" />
 
 # Mariam Elsherbeny
 
 ### ML & Deep Learning Engineer
 
-Building practical AI systems — from model development and experimentation to deployment.
+Building practical AI systems — from model development and experimentation to applications.
 
-[LinkedIn](https://www.linkedin.com/in/mariam-el-sherbeny/) · [GitHub](https://github.com/mariam-elsherbeny)
+<a href="https://www.linkedin.com/in/mariam-el-sherbeny/"><img src="https://img.shields.io/badge/LinkedIn-c76b9c?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/mariam-elsherbeny"><img src="https://img.shields.io/badge/GitHub-4b3456?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
 ---
 
-## About
+## ✿ A little about me
 
-I'm an AI graduate interested in developing intelligent systems that solve real-world problems. I enjoy working across the ML lifecycle: understanding data, experimenting with models, evaluating results, and building applications around them.
+I'm an AI graduate interested in building intelligent systems that solve real-world problems. I enjoy the full process: understanding data, experimenting with models, evaluating results, and turning ideas into working applications.
 
-**Areas of interest:** Machine Learning · Deep Learning · Computer Vision · Applied AI · RAG
+**Currently drawn to:** Machine Learning · Deep Learning · Computer Vision · Applied AI · RAG
 
-## Tech Stack
+## ✿ Tools I work with
 
-| Area | Technologies |
-|:--|:--|
-| **Languages** | Python · SQL |
-| **Machine Learning** | Scikit-learn · LightGBM |
-| **Deep Learning** | PyTorch · Neural Networks |
-| **AI & LLMs** | Hugging Face · Transformers · RAG · Embeddings |
-| **Backend & Tools** | FastAPI · Docker · Git · GitHub |
+<div align="center">
 
-## Featured Projects
+<img src="https://img.shields.io/badge/Python-4b3456?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4b3456?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-c76b9c?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-4b3456?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/LightGBM-c76b9c?style=flat-square" />
+<img src="https://img.shields.io/badge/FastAPI-4b3456?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-c76b9c?style=flat-square&logo=huggingface&logoColor=white" />
+<img src="https://img.shields.io/badge/Transformers-4b3456?style=flat-square" />
+<img src="https://img.shields.io/badge/Docker-c76b9c?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-4b3456?style=flat-square&logo=git&logoColor=white" />
+
+</div>
+
+## ✿ Featured projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mariam-elsherbeny/CAN-Bus-hacking">CAN Bus Attack Detector</a></h3>
-      <p>Automotive intrusion detection using LightGBM, feature engineering, model evaluation, and a streaming FastAPI service.</p>
-      <sub>Machine Learning · LightGBM · FastAPI</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mariam-elsherbeny/doodle-duel">Doodle Duel</a></h3>
-      <p>An interactive drawing game powered by neural networks and CNN-based recognition, with real-time predictions.</p>
-      <sub>Neural Networks · CNN · Real-time AI</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mariam-elsherbeny/heart-lung-backend">Heart & Lung Digital Twin</a></h3>
-      <p>A 3D medical simulation combining PyTorch, FastAPI, and Three.js. Awarded <strong>2nd place nationwide at Abdaa 13</strong>.</p>
-      <sub>PyTorch · FastAPI · Three.js</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mariam-elsherbeny/Movie-Talk">MovieTalk</a></h3>
-      <p>A RAG application using semantic retrieval, cross-encoder reranking, and cited generation.</p>
-      <sub>RAG · Embeddings · Reranking</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top" bgcolor="#24182e">
+
+### <a href="https://github.com/mariam-elsherbeny/CAN-Bus-hacking">01 · CAN Bus Attack Detector</a>
+
+Detects attacks on a vehicle's CAN network using attack-specific LightGBM models. Includes engineered streaming features, an alerting rule, a FastAPI service, log replay, and a live dashboard.
+
+<sub>**Python** · **LightGBM** · **FastAPI** · **Streamlit**</sub>
+
+</td>
+<td width="50%" valign="top" bgcolor="#24182e">
+
+### <a href="https://github.com/mariam-elsherbeny/doodle-duel">02 · Doodle Duel</a>
+
+Draw while a model guesses in real time — including the ability to say when it doesn't know. Compares a NumPy neural network with a CNN.
+
+<sub>**Python** · **Neural Networks** · **CNN** · **Gradio**</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" bgcolor="#24182e">
+
+### <a href="https://github.com/mariam-elsherbeny/heart-lung-backend">03 · Heart & Lung Digital Twin</a>
+
+A web-based digital twin for visualizing heart and lung dynamics, combining ML predictions with interactive 3D models. **2nd place nationwide at Abdaa 13.**
+
+<sub>**PyTorch** · **FastAPI** · **Three.js**</sub>
+
+</td>
+<td width="50%" valign="top" bgcolor="#24182e">
+
+### <a href="https://github.com/mariam-elsherbeny/Movie-Talk">04 · MovieTalk</a>
+
+A movie-script RAG app that retrieves relevant scenes, reranks them with a cross-encoder, and generates answers grounded in cited excerpts.
+
+<sub>**RAG** · **MiniLM** · **Cross-Encoder** · **Qwen2.5**</sub>
+
+</td>
+</tr>
 </table>
 
-## More Projects
+## ✿ More experiments
 
-- [arxiv-rag-assistant](https://github.com/mariam-elsherbeny/arxiv-rag-assistant) — Research-paper retrieval and question answering.
-- [AR2SQL](https://github.com/mariam-elsherbeny/AR2SQL) — Parameter-efficient fine-tuning with QLoRA.
-- [snap-to-3d](https://github.com/mariam-elsherbeny/snap-to-3d)
-- [Madda-chat-the-law](https://github.com/mariam-elsherbeny/Madda-chat-the-law)
+- [**arxiv-rag-assistant**](https://github.com/mariam-elsherbeny/arxiv-rag-assistant) — RAG assistant for recent AI papers, with source citations.
+- [**AR2SQL**](https://github.com/mariam-elsherbeny/AR2SQL) — QLoRA fine-tuning of Qwen2.5-Coder for Arabic text-to-SQL using Arabic Spider; currently under evaluation.
+- [**snap-to-3d**](https://github.com/mariam-elsherbeny/snap-to-3d) — project repository.
+- [**Madda-chat-the-law**](https://github.com/mariam-elsherbeny/Madda-chat-the-law) — RAG chatbot project focused on Egyptian labour law.
 
 ---
 
@@ -74,8 +96,10 @@ I'm an AI graduate interested in developing intelligent systems that solve real-
 
 ### Let's connect
 
-Open to conversations about machine learning, deep learning, computer vision, and applied AI.
+Always happy to talk about ML, deep learning, computer vision, and building useful AI.
 
-[LinkedIn](https://www.linkedin.com/in/mariam-el-sherbeny/) · [GitHub](https://github.com/mariam-elsherbeny)
+<a href="https://www.linkedin.com/in/mariam-el-sherbeny/"><img src="https://img.shields.io/badge/Find_me_on_LinkedIn-c76b9c?style=flat-square&logo=linkedin&logoColor=white" /></a>
+
+<sub>Made with curiosity and a suspicious amount of pink.</sub>
 
 </div>
