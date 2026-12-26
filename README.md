@@ -10,6 +10,7 @@ I build AI systems — from model experiments to working applications.
 
 <a href="https://www.linkedin.com/in/mariam-el-sherbeny/"><img src="https://img.shields.io/badge/LinkedIn-c76b9c?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/mariam-elsherbeny"><img src="https://img.shields.io/badge/GitHub-4b3456?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://mariam-elsherbeny.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-c76b9c?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
