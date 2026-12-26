@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center">\n\n<img src="assets/pink-banner.svg" width="100%" alt="Soft pink pixel-inspired profile banner" />
 
 <img src="assets/mascot.png" width="170" alt="Mariam's pixel-art mascot" />
 
